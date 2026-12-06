@@ -1,0 +1,2 @@
+--[Obfuscated by Hercules v2.0.0 | hercules-obfuscator.xyz/discord | hercules-obfuscator.xyz/source]
+local gbrIobvsb;gbrIobvsb=print;local function JDKczqlGifX(a,b) return a+b end local BuYGUtcHJ=JDKczqlGifX(19,23);gbrIobvsb("local smoke test",BuYGUtcHJ)

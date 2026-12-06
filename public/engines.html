@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#08090d" />
+<title>Engine directory — t0api</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css" />
+<link rel="stylesheet" href="/site.css" />
+</head>
+<body>
+  <div class="wrap site-wrap">
+    <header class="top">
+      <a class="brand" href="/">t0api<span class="brand-dot">.</span></a>
+      <nav aria-label="Điều hướng chính">
+        <a class="active" href="/engines">Engines</a>
+        <a href="/preview">Test preview</a>
+        <a href="/docs">API Docs</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-heading">
+        <p class="eyebrow">DIRECTORY / 01</p>
+        <h1>Engine directory</h1>
+        <p class="hero-copy">Mỗi engine có trang thông tin và tester riêng. Nhãn trạng thái phân biệt engine local, thử nghiệm, proxy và service cần cấu hình.</p>
+        <label class="search-wrap" for="engine-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="engine-search" type="search" placeholder="Tìm engine..." autocomplete="off" />
+        </label>
+      </section>
+      <div id="engine-grid" class="engine-grid" aria-live="polite"></div>
+      <p id="catalog-error" class="notice error-notice" role="status"></p>
+    </main>
+    <footer class="site-footer"><span>t0api</span><span id="engine-count">Loading catalog…</span><span><a href="/preview">Xem test preview</a></span></footer>
+  </div>
+  <script src="/app.js"></script>
+  <script src="/site.js"></script>
+</body>
+</html>

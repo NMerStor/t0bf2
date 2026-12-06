@@ -194,6 +194,7 @@ const ENGINES = [
 ];
 
 const SAMPLE = `local function greet(name)\n  print("Hello, " .. name)\nend\n\ngreet("world")`;
+window.T0API_ENGINES = ENGINES;
 
 function getKey() {
   return localStorage.getItem("t0api_key") || "";
@@ -341,13 +342,28 @@ async function runEngine(engine, card) {
 }
 
 function init() {
-  renderKeyBar();
   const container = document.getElementById("engines");
-  container.innerHTML = ENGINES.map(renderEngineCard).join("");
+  if (!container) return;
+
+  const requestedId = new URLSearchParams(window.location.search).get("engine");
+  if (!requestedId) {
+    container.innerHTML = '<p class="notice">Hãy chọn một engine trong <a href="/engines">Engine directory</a> để mở tester riêng.</p>';
+    return;
+  }
+
+  const selectedEngine = ENGINES.find((engine) => engine.id === requestedId);
+  if (!selectedEngine) {
+    container.innerHTML = '<p class="notice error-notice">Không tìm thấy engine. Hãy quay lại <a href="/engines">Engine directory</a>.</p>';
+    return;
+  }
+
+  renderKeyBar();
+  container.innerHTML = renderEngineCard(selectedEngine);
+  const title = document.getElementById("tester-title");
+  if (title) title.textContent = `Tester · ${selectedEngine.name}`;
 
   container.querySelectorAll(".card").forEach((card) => {
-    const engine = ENGINES.find((e) => e.id === card.dataset.engine);
-    card.querySelector('[data-role="run"]').addEventListener("click", () => runEngine(engine, card));
+    card.querySelector('[data-role="run"]').addEventListener("click", () => runEngine(selectedEngine, card));
     card.querySelector('[data-role="copy"]').addEventListener("click", () => {
       const txt = card.querySelector('[data-role="result"]').value;
       navigator.clipboard?.writeText(txt);

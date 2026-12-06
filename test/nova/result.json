@@ -1,0 +1,11 @@
+{
+  "engine": "nova",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 58179,
+  "details": {
+    "success": true,
+    "engine": "nova",
+    "level": "medium"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "engine": "catph",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 86632,
+  "details": {
+    "success": true,
+    "engine": "catph",
+    "preset": "customvm"
+  }
+}

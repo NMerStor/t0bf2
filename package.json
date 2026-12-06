@@ -6,7 +6,8 @@
   "description": "Unified Lua/Luau obfuscation API gateway (luaegis, clyde, veil, lumora, prometheus, hercules, moonsecv2, wearedev) for Vercel.",
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "dev": "vercel dev"
+    "dev": "vercel dev",
+    "test:engines": "npm run build && node test/run-local-engines.mjs"
   },
   "dependencies": {
     "wasmoon": "^1.16.0"

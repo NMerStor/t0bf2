@@ -1,0 +1,12 @@
+{
+  "engine": "exfuscator",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 140757,
+  "details": {
+    "success": true,
+    "engine": "exfuscator",
+    "preset": "medium",
+    "seed": 12648430
+  }
+}

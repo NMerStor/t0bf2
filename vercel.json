@@ -12,6 +12,10 @@
     }
   },
   "rewrites": [
-    { "source": "/docs", "destination": "/docs.html" }
+    { "source": "/docs", "destination": "/docs.html" },
+    { "source": "/engines", "destination": "/engines.html" },
+    { "source": "/engine", "destination": "/engine.html" },
+    { "source": "/preview", "destination": "/preview.html" },
+    { "source": "/tester", "destination": "/tester.html" }
   ]
 }

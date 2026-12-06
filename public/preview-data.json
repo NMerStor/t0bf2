@@ -1,0 +1,140 @@
+{
+  "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+  "engines": [
+    {
+      "id": "luaegis",
+      "name": "luaegis",
+      "success": true,
+      "outputBytes": 648,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "-- luaegis 00c0ffee\nreturn(function(...)local _ke729ccb={0x7a,0x9c,0x6,0xa9,0x89,0x45,0x67,0x96,0x4a,0x71,0x6b,0xf2,0xbe};local _d7d52447=function(a)local r={};for i=1,#a do;r[i]=string.char(bit32.bxor(string.byte(a,i),_ke729ccb[(i-1)%#_ke729ccb+1]));end;return table.concat(r);end;local _see8c614={_d7d52447('\\022\\243e\\200\\229e\\020\\251%\\026\\014\\210\\202\\031\\239r')};local function _l0ool0l1(_OoIOl_0I2,_O0oIO0oO03)return _OoIOl_0I2+_O0oIO0oO03;end;local __l0IIolII04=_l0ool0l1(bit32.bxor(0x3,0x10),61-38);if bit32.bxor(0x58,0x58)==0 then print(_see8c614[(65-55)-bit32.bxor(0x3f,0x36)],__l0IIolII04);else local _j8543=4;_j8543=_j8543+0;end;end)(...)",
+      "truncated": false
+    },
+    {
+      "id": "clyde",
+      "name": "clyde",
+      "success": true,
+      "outputBytes": 381,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "local a = {}\nlocal g = function(b, c)\n  if (((1 + 1) == 2) and a[b]) then\n    return a[b]\n  end\n  local d = {}\n  for e = 1, #b do\n    d[e] = string.char(bit32.bxor(b[e], c))\n  end\n  local f = table.concat(d)\n  a[b] = f\n  return f\nend\nlocal function h(i, j)\n  return (i + j)\nend\nlocal k = h(19, 23)\nprint(g({54, 53, 57, 59, 54, 122, 41, 55, 53, 49, 63, 122, 46, 63, 41, 46}, 90), k)",
+      "truncated": false
+    },
+    {
+      "id": "veil",
+      "name": "veil",
+      "success": true,
+      "outputBytes": 645,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "-- veil 00c0ffee\nreturn(function(...)local _ke729ccb={0x7a,0x9c,0x6,0xa9,0x89,0x45,0x67,0x96,0x4a,0x71,0x6b,0xf2,0xbe};local _d7d52447=function(a)local r={};for i=1,#a do;r[i]=string.char(bit32.bxor(string.byte(a,i),_ke729ccb[(i-1)%#_ke729ccb+1]));end;return table.concat(r);end;local _see8c614={_d7d52447('\\022\\243e\\200\\229e\\020\\251%\\026\\014\\210\\202\\031\\239r')};local function _l0ool0l1(_OoIOl_0I2,_O0oIO0oO03)return _OoIOl_0I2+_O0oIO0oO03;end;local __l0IIolII04=_l0ool0l1(bit32.bxor(0x3,0x10),61-38);if bit32.bxor(0x58,0x58)==0 then print(_see8c614[(65-55)-bit32.bxor(0x3f,0x36)],__l0IIolII04);else local _j8543=4;_j8543=_j8543+0;end;end)(...)",
+      "truncated": false
+    },
+    {
+      "id": "lumora",
+      "name": "lumora",
+      "success": true,
+      "outputBytes": 877375,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "--[[\n    Lumora Better Numerical VM\n    Triple-layer numbers-only payload\n]]\nlocal function vm()\n    local n = {\n        161,178,195,212,106,86,160,149,1,79,34,157,102,229,1,76,34,200,85,82,\n        68,176,17,195,170,185,136,73,102,91,85,142,68,76,68,117,119,86,153,29,\n        170,66,153,32,51,124,136,194,17,134,85,120,68,89,153,10,34,113,1,64,\n        51,136,85,157,68,207,119,48,51,10,119,45,102,203,136,253,153,12,102,200,\n        85,92,34,99,153,52,51,144,102,92,85,144,136,89,34,48,102,203,85,75,\n        85,77,119,221,34,243,153,57,1,66,170,201,85,217,1,79,136,80,1,131,\n        85,159,34,67,68,94,34,199,1,69,68,249,119,14,102,127,102,95,51,62,\n        51,204,85,154,153,247,68,251,153,41,102,96,153,133,34,162,85,183,85,77,\n        51,36,119,38,85,28,34,192,34,36,17,111,1,86,1,77,102,176,153,66,\n        136,6,170,140,136,93,170,191,153,199,68,24,51,139,1,64,17,115,85,22,\n        102,160,1,87,51,44,119,97,1,74,153,87,136,97,153,223,17,219,17,69,\n        51,198,1,76,102,78,34,174,17,217,170,27,136,148,34,46,1,77,1,131,\n        119,249,136,241,1,66,68,130,136,107,1,71,85,189,34,210,85,94,17,83,\n        34,42,102,207,85,201,136,244,136,160,170,67,1,71,170,208,17,7,51,18,\n        153,21",
+      "truncated": true
+    },
+    {
+      "id": "25ms-obf",
+      "name": "25ms-obf",
+      "success": true,
+      "outputBytes": 79,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "local function L(L,l)return L+l end local l=L(19,23)print(\"local smoke test\",l)",
+      "truncated": false
+    },
+    {
+      "id": "hercules",
+      "name": "hercules",
+      "success": true,
+      "outputBytes": 254,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "--[Obfuscated by Hercules v2.0.0 | hercules-obfuscator.xyz/discord | hercules-obfuscator.xyz/source]\nlocal gbrIobvsb;gbrIobvsb=print;local function JDKczqlGifX(a,b) return a+b end local BuYGUtcHJ=JDKczqlGifX(19,23);gbrIobvsb(\"local smoke test\",BuYGUtcHJ)",
+      "truncated": false
+    },
+    {
+      "id": "moonsecv2",
+      "name": "moonsecv2",
+      "success": true,
+      "outputBytes": 26464,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "_, Protected_by_MoonSecV2, Discord = 'discord.gg/gQEH2uZxUk'\n\n\n,nil,nil;return(function(...) _msec=(function(o,h,l)local G=h[(-#{141,\",\",(function()return{','}end)(),42}+435)];local E=l[o[(-#\"register state frame\"+(0x56a-31))]][o[(113174/0x8e)]]or function(o,l)return o*(2^l)end;local _=((-46+0x44)+-#[[opcode handler table]]);local e=(-#{{},\",\",'nil',{},(function()return{','}end)(),'nil'}+7);local g=l[o[(-#\"moonsec v2 protection\"+(0x31a-42))]][o[(-#\"stack frame pointer\"+(0x567-67))]];local D=(0x22-31);local r=l[o[(-#{\",\",170,59}+375)]][o[(-#{{},{}}+1380)]];local b=((10+0xe)+-#[[protected by moonsec v2]]);local n=(0x41-62);local d=(465/0x9b);local H=(0x75-114);local a=((0x1b0/18)+-#\"lexical scope upvalue\");local F=(0x5f-92);local L=((-9+0x1f)+-#[[constant pool table]]);local w=(100/0x19);local u=((0xe6/10)+-#\"stack frame pointer\");local t=(-#\"protected by moonsec v2\"+(0x52-55));local x=((7+0x14)+-#[[dynamic constant loader]]);local s=(-152+0x9c);local U=((0x420/44)+-#\"opcode handler table\");local M=(0x11e/143);local B=(-#{'nil','nil','nil','nil',\",\",\",\"}+8);local p=(-52+0x36);local m=(0x96/75);local P=(-95+0x61);local O=((-35+0x38)+-#[[constant pool table]]);local I=o[(135382/0x7f)];",
+      "truncated": true
+    },
+    {
+      "id": "oxyfuscator",
+      "name": "oxyfuscator",
+      "success": true,
+      "outputBytes": 556,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "-- Protected using Oxyfuscator v0.9\nlocal __oxy_s_7j3la_i5j=function(__oxy_t_7j3la_i5j,__oxy_k_7j3la_i5j)local __oxy_o_7j3la_i5j={} for __oxy_i_7j3la_i5j=1,#__oxy_t_7j3la_i5j do __oxy_o_7j3la_i5j[__oxy_i_7j3la_i5j]=string.char((__oxy_t_7j3la_i5j[__oxy_i_7j3la_i5j]-__oxy_k_7j3la_i5j)%256) end return table.concat(__oxy_o_7j3la_i5j) end\nlocal function _vzvIqIl(vq01Oz_, lIz0IzOz)\n  return vq01Oz_ + lIz0IzOz\nend\n\nlocal IlIIl1qzx_ = _vzvIqIl(19, 23)\nprint(__oxy_s_7j3la_i5j({211,214,202,200,211,135,218,212,214,210,204,135,219,204,218,219},103), IlIIl1qzx_)\n",
+      "truncated": false
+    },
+    {
+      "id": "moonsecv3",
+      "name": "moonsecv3",
+      "success": true,
+      "outputBytes": 7006,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "([[This file was protected with MoonSec V3]]):gsub('.+',(function(v)_oL_M0_oe7VH3=v;end));return(function(t,...)local v,b,h,u,y,k;do local w,z,t=24915,0,{};while z<13 do z=z+1;w=(w*0x61+380)%0xfff1;local w=w%6;if w<3 then if w<1 then if not t[0xf575]then t[0xf575]=1;k=function(t)local y=1;local function k(v)y=y+v;return t:sub(y-v,y-1);end;while true do local t=k(1);if t==\"\\5\"then break end;local y=k(b.byte(k(1)));if t==\"\\0\"then y=u[y][k(b.byte(k(1)))]elseif t==\"\\4\"then y=u[y]elseif t==\"\\2\"then y=h(y)end;v[k(8)]=y;end;end;end else if w>=2 then if not t[0x4dc5]then t[0x4dc5]=1;h=tonumber;end else if not t[0xb15a]then t[0xb15a]=1;b=string;end end end else if w>=4 then if w<5 then if not t[0x127a3]then t[0x127a3]=1;u=getfenv and getfenv()or _ENV;end else if not t[0x16a6b]then t[0x16a6b]=1;y=\"\\4\\8\\116\\111\\110\\117\\109\\98\\101\\114\\104\\107\\67\\109\\95\\82\\90\\67\\0\\6\\115\\116\\114\\105\\110\\103\\4\\99\\104\\97\\114\\117\\68\\101\\76\\68\\118\\106\\101\\0\\6\\115\\116\\114\\105\\110\\103\\4\\98\\121\\116\\101\\88\\99\\117\\112\\76\\77\\82\\106\\0\\6\\115\\116\\114\\105\\110\\103\\3\\115\\117\\98\\112\\102\\113\\108\\119\\78\\114\\75\\0\\5\\116\\97\\98\\108\\101\\6\\99\\111\\110\\99\\97\\116\\98\\76\\99\\100\\76\\83\\89\\82\\0\\5\\116\\97\\98\\108\\101\\6\\105\\110\\115\\101\\114\\116\\73\\7",
+      "truncated": true
+    },
+    {
+      "id": "eatfuscator",
+      "name": "eatfuscator",
+      "success": true,
+      "outputBytes": 522821,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "-- Protected By Eatfuscator | dsc.gg/eatfuscator\nreturn({function(...)local ii,_O1o,iI1_,_IO,I11o,ol,_1l local iiiI,o_10,i0_O,ol0l,Oi,__Oo,_l0I local ili,IIoo,I_li,o1I,iO1I,Oi1,iIi local Io0I1,l_,ooi,OIlii,_01,I_1,i1Oo local _o,Il__o,O_1_0,Iio,o1_,_i1,iliI local _1I,OOo,l_lI,li,ii0_,O0I,oll local o0ol,Ili_,I_o,_oi_,ll1O,io0l,ioO local ilI_,l_o,_iO,I10,il_,o_1i,O0_ local OO_,l1l,oi,olOoO,O_oi,_l01,loo local oo0O,iiO,oO_,l0,_i,_oio1,_OoiO local OoII,o0l,I01,O01O,IiOIO,oilI,IOl local I1I,o_,I1i,O_o_,oOOI,Olio,OI0o local IOi,_Ol0,ooo,_o0,oo0,Ol11,liI0 local ll_,II,ii_,iolO,o0oO,Oo_O,lo1 local i_OI,Ii__1,liI local __oOo={[0x31CAAE]=0x4DFC4,[0x4DFC4]=0x3A2B61,[0x3A2B61]=0x3B8267,[0x3B8267]=0x526A1B,[0x526A1B]=0x584F12,[0x584F12]=0xAFC6E,[0xAFC6E]=0x2AC2F0,[0x2AC2F0]=0x424A0F,[0x424A0F]=0x67F27A,[0x67F27A]=0x539270,[0x539270]=0x178CC7,[0x178CC7]=0x7EE1A8,[0x7EE1A8]=0x494E11,[0x494E11]=0x19F2C,[0x19F2C]=0x16EEB1,[0x16EEB1]=0x4094A5,[0x4094A5]=0x233552,[0x233552]=0x443A4,[0x443A4]=0x11E939,[0x11E939]=0x6F6929,[0x6F6929]=0x46970,[0x46970]=0x9225,[0x9225]=0x554EA3,[0x554EA3]=0x988BE,[0x988BE]=0xFB60A,[0xFB60A]=0x283613}local lii,o0,lI0I=0x31CAAE,nil,0x0 if#__oOo+lI0I>-0x1 then repeat if lii==",
+      "truncated": true
+    },
+    {
+      "id": "nova",
+      "name": "nova",
+      "success": true,
+      "outputBytes": 58179,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "local gPJKHYAD = {(-31 + 37),(221 + 6),(-35 + 45),(249 + 5),(-18 + 28),(246 + 7),(-35 + 44),(48 + 41),(-40 + 43),(186 + 47),(2 + 10),(93 + 6),(-25 + 35),(111 + 39),(-26 + 36),(147 + 1),(6 + 4),(126 + 27),(-10 + 20),(206 + 7),(-6 + 19),(39 + 41),(-30 + 41),(28 + 46),(0 + 12),(49 + 42),(-37 + 47),(35 + 4),(-21 + 31),(17 + 38),(-35 + 45),(-49 + 49),(-34 + 44),(11 + 20),(8 + 2),(-13 + 43),(-3 + 13),(75 + 38),(5 + 5),(95 + 13),(-37 + 47),(102 + 11),(-34 + 44),(34 + 3),(-41 + 41),(33 + 1),(5 + 6),(188 + 46),(-14 + 24),(-5 + 40),(-33 + 46),(97 + 19),(-13 + 16),(15 + 29),(2 + 10),(65 + 4),(-27 + 37),(184 + 43),(-27 + 39),(117 + 41),(-27 + 30),(136 + 19),(-33 + 43),(231 + 12),(6 + 1),(209 + 3),(-31 + 34),(165 + 46),(-13 + 25),(72 + 16),(-39 + 49),(208 + 20),(-12 + 22),(158 + 48),(-25 + 37),(76 + 41),(-7 + 18),(19 + 42),(-24 + 34),(177 + 29),(-37 + 47),(185 + 21),(-20 + 34),(142 + 15),(7 + 4),(221 + 24),(-7 + 17),(183 + 23),(-10 + 24),(203 + 39),(-40 + 43),(186 + 48),(8 + 2),(116 + 14),(-10 + 23),(53 + 22),(-8 + 11),(170 + 21),(-25 + 37),(14 + 20),(-7 + 9),(-17 + 17),(3 + 7),(108 + 18),(-22 + 32),(113 + 1),(-33 + 41),(196 + 45),(11 + 0),(67 + 0),(-38 + 48),(64 + 48),(-16 + 26),(119 + 6),(-38",
+      "truncated": true
+    },
+    {
+      "id": "exfuscator",
+      "name": "exfuscator",
+      "success": true,
+      "outputBytes": 140757,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "(function(...)do do do local ew=(2147483392+255 );local ex=((2147483392+254 ));local ey=((2^31 ));local ez=((4294967295+1));local fa=(((4096*4096 )));local fb=((8388607+1 ));local fc=(65535+1);local as=((getfenv and getfenv(1) or _G));local amn,amo,amp,amw,ao,an,ei,ap,am,aq,amu,amv;local aor=((815082 ));local aos=(((aor-460545)%43563677 ));aos=aos*16+aor ;aor=aos%16 ;do local aot=((987840 ));local aou=(((aot*94%43563677 )));aot=aou+475105 end; local eq=((as[\"\\101\\114\\114\\111\\114\"]));local function dl() eq(\"\\069\\088\\070\\049\",0) end;if type(as)~=\"table\" then dl() end;amn=as[\"\\115\\116\\114\\105\\110\\103\"] ;amo=as[\"\\109\\097\\116\\104\"] ;amp=as[\"\\116\\097\\098\\108\\101\"];if type(amn)~=\"table\" or type(amo)~=\"table\" or type(amp)~=\"table\" then dl() end;ao=amn.byte ;an=amn.char ;ei=amn.sub ;amu=amn.len ;amv=amn.rep ;ap=amp.concat ;am=amo.floor;if type(ao)~=\"function\" or type(an)~=\"function\" or type(ei)~=\"function\" or type(amu)~=\"function\" or type(amv)~=\"function\" or type(ap)~=\"function\" or type(am)~=\"function\" then dl() end;if ao(\"\\065\\090\",1)~=65 or ao(\"\\065\\090\",2)~=90 or ei(\"\\097\\113\\119\\122\",2,3)~=\"\\113\\119\" or an(88)~=\"\\088\" or amu(\"\\097\\113\\055\")~=3 or amv(\"\\107\\050\",3)~=\"\\107\\050\\107\\050\\107",
+      "truncated": true
+    },
+    {
+      "id": "catph",
+      "name": "catph",
+      "success": true,
+      "outputBytes": 86632,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "local F=(((((((((((((((\"67fsN#6fN;*,m-;2y^@Hh@&!;;;0^dAxv-;*,m-;4~j|zFUAG;;;0<UqA*~ac-uzxrF9!;;;;!zyd(J;gVVd;h>6~cYJPZ3Gf8,;kkO0./jYj;;44,8%rwR;\"..\"gTU<;-luK2(WAkk%RSLh_FZ);*,m-;2u|Ca/f3;;;;0u3zI#q;*,m-;-E4OH&?^g;;;;(tF4St;*,m-;4:4nzqs)B;;;03H#QjL;*,m-;)o1X3xX;x;;;0vF\")..\"LvsA;*,m-;)L1l^#9w4;;;;atQgqP;gcz/;OLL*K&HFw1><<WQpUP2;;lyk1qFEp0q5$RfZ/O#<k@xI;;luWuBk8-;((kleQ3mB0JZo)pyUxw87RDC;;;0dN\")..\"l;i00q5$Rcb1L)/xAMm;;0Eua3#|#;*,m-;h@smp7NX$;;;03aEF&90q5$Rcgo!w3m!<9;;V&#H7W|d0q5$RfK5(jcj8R:;;0@T//kD64@N,zuO~#VHxWTQU\")..\"q8H;8G-p7;;;;ZdoYKq;*Uq~;hq|$xomb@;;Vg!&i2^XQ.VZ|;*,m-;f$fxum)QO;;;0xeVU*V;*,m-;fPs%F(,,<;;;0;xIyGY;;;;q&*6V2;*,m-;O^Wra\")..\"^3Z-;;;0vUqZLw;;;;+QRor@;*,m-;O;+j2oe+z;;;0z2*TWc;*,m-;~GqsvhBIW;;;;6Qxcoc;((kl;;ka-;;lX4ca/Gd0JZo)u9-z2.DBz6;;;0eUqK!~u\")..\"O4@+;;;0u&gX~3;*,m-;fk<(pzt_W;;;;ndy2mZ;*,m-;4>+va7p8#;;;0@WL_OF0JZo)8@q+OUq.yw;;;;o/7W;eFv.qRpxTuB;;lGnHIPck0JZo)xI/Oh&\")..\"4HSm;;;;GUZcX;;gg_F;2f%(xRJbOH#k+EH:WSdut3f/;*,m-;~Jv;8?nz&;;;0UpdQwF;*,m-;2tQiQgpwm;;;0z8+/RZupKwN;;VemF;A(k;kkO0x(BSM;\")..\";0(QarVK#32d.O;*,m-;R.ct2kVYz;;;0tux3-caOzKK;;l2/Fc.%K0q5$RUq(8:L>~(G;;lu$t1uUe0q5$RNK.P@Kld0R;;l_@.kt;n;gVVd;f/KzkNaxXN\")..\"lkw;l<^Rh.jRbwjK8VN<H!ci;;;;Z8O/l(;*,m-;-fn;3hr(C;;;",
+      "truncated": true
+    },
+    {
+      "id": "claudium",
+      "name": "claudium",
+      "success": true,
+      "outputBytes": 81,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "local function a(c,d)return c+d end; local b=a(19,23) print(\"local smoke test\",b)",
+      "truncated": false
+    },
+    {
+      "id": "ig67",
+      "name": "ig67",
+      "success": true,
+      "outputBytes": 36748,
+      "input": "local function add(a, b)\n  return a + b\nend\n\nlocal answer = add(19, 23)\nprint(\"local smoke test\", answer)\n",
+      "outputPreview": "--// This file was created by local-smoke-test v1.0\n\nreturn(function(...)local V,H do local k=127 local WW=(481)-(226) local J=function(x)return x end local F={} for i=0,64,1 do F[i]={} for j=0,64,1 do F[i][j]=0 end end local L={33,64,35,36} local F={37,94,38,42} local w={40,41,95,43} local r={45,61,91,93} local r={} local P=1 for _,arr in ipairs({L,F,w,r}) do for i=1,#arr,1 do r[P]=string.char(tonumber(arr[i]) or 0) P=P+1 end end r=table.concat(r) local R=(1760)-(1685) local T=(4378)-(4302) local S=R+T local function E(a,b) if F[a] and (F[a][b] and F[a][b]~=0) then return F[a][b] end local kk=0 for bit=0,7,1 do local J=a/2+b/2 if J~=math.floor(J) then kk=kk+(2)^bit end a=math.floor(a/2) b=math.floor(b/2) end if a<256 and b<256 then F[a]=F[a] or {} F[a][b]=kk end return kk end local U={} for i=1,#r,1 do U[string.sub(r,i,i)]=i-1 end local function BS(ch) return U[ch] or 0 end local YU=\"&)&-%&^!$%^$&(^&$(^*|&]*$|*%&^*$*%|^]^]&)&[&%&^*(|%=*(&@^_**^#^)%_&(*(|&-&]&@&%|&*&^*%&(&]&]&+|*$&^*%&=&^*%&@*%&@&#&-&^|&[%+%(&[^&$)&]*(*)^_|&@$*%@$)$(^&&[%=%#*#|*$*%*#&)&[&*|*$&=&]&+&^|**&@$@$(^@&[&^^**(*@|*!*#&)&[*%|*%&@&#&-&^|$)*)&+%_$&%)$^&@$*&]|&#*$^$%#&+^%&^*%&&&#|&-&]&$&@&-#!*$&=&]&+&^#!*%&^*$*",
+      "truncated": true
+    }
+  ]
+}

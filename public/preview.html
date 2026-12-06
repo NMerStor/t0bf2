@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#08090d" />
+<title>Test preview — t0api</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500;700&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css" />
+<link rel="stylesheet" href="/site.css" />
+</head>
+<body>
+  <div class="wrap site-wrap">
+    <header class="top">
+      <a class="brand" href="/">t0api<span class="brand-dot">.</span></a>
+      <nav aria-label="Điều hướng chính">
+        <a href="/engines">Engines</a>
+        <a class="active" href="/preview">Test preview</a>
+        <a href="/docs">API Docs</a>
+      </nav>
+    </header>
+    <main>
+      <section class="page-heading">
+        <p class="eyebrow">SAMPLE OUTPUT / 02</p>
+        <h1>Test preview</h1>
+        <p class="hero-copy">Input mẫu và output được đọc từ bộ smoke test trong <code>test/</code>. Trang chỉ hiển thị văn bản; không chạy mã trong trình duyệt.</p>
+      </section>
+      <section class="preview-toolbar">
+        <label for="preview-engine">Engine đã test</label>
+        <select id="preview-engine"><option>Đang tải…</option></select>
+        <span id="preview-status" class="status-chip">Loading</span>
+      </section>
+      <p id="preview-error" class="notice error-notice" role="status"></p>
+      <div id="preview-content" class="preview-grid"></div>
+    </main>
+    <footer class="site-footer"><span>t0api</span><span>Mẫu vô hại · output tĩnh</span><span><a href="/engines">Quay lại engines</a></span></footer>
+  </div>
+  <script src="/app.js"></script>
+  <script src="/site.js"></script>
+</body>
+</html>

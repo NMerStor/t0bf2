@@ -1,0 +1,11 @@
+{
+  "engine": "eatfuscator",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 522821,
+  "details": {
+    "success": true,
+    "engine": "eatfuscator",
+    "license": "AGPL-3.0 -- see docs/upstream/eatfuscator-LICENSE for the full text and lib/engines/eatfuscator/ for the unmodified source (network-use source-availability notice)."
+  }
+}

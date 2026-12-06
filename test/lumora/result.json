@@ -1,0 +1,16 @@
+{
+  "engine": "lumora",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 877375,
+  "details": {
+    "success": true,
+    "outputBytes": 877375,
+    "originalBytes": 106,
+    "seed": {
+      "k1": 86,
+      "k2": 160,
+      "k3": 149
+    }
+  }
+}

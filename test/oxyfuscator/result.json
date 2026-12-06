@@ -1,0 +1,11 @@
+{
+  "engine": "oxyfuscator",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 556,
+  "details": {
+    "success": true,
+    "engine": "oxyfuscator",
+    "preset": "balanced"
+  }
+}

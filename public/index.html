@@ -3,32 +3,71 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>t0api — Lua/Luau Obfuscation Gateway</title>
+<meta name="theme-color" content="#08090d" />
+<title>t0api — Lua/Luau Engine Gateway</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css" />
+<link rel="stylesheet" href="/site.css" />
 </head>
 <body>
-  <div class="wrap">
+  <div class="wrap site-wrap">
     <header class="top">
-      <h1>t0api</h1>
-      <nav>
-        <a href="/" class="active">Tester</a>
+      <a class="brand" href="/">t0api<span class="brand-dot">.</span></a>
+      <nav aria-label="Điều hướng chính">
+        <a href="/engines">Engines</a>
+        <a href="/preview">Test preview</a>
         <a href="/docs">API Docs</a>
       </nav>
     </header>
 
-    <div id="key-bar" class="key-bar"></div>
+    <main>
+      <section class="hero">
+        <p class="eyebrow"><span class="status-dot"></span> LUA / LUAU · ENGINE GATEWAY</p>
+        <h1>Chọn engine.<br><span>Xem rõ từng kết quả.</span></h1>
+        <p class="hero-copy">Tra cứu engine theo từng trang, kiểm tra trạng thái chạy local và xem trước output mẫu vô hại. Các mẫu preview chỉ là kết quả tĩnh, không chạy lại engine.</p>
+        <div class="hero-actions">
+          <a class="button-link primary" href="/engines">Khám phá engines <span aria-hidden="true">→</span></a>
+          <a class="button-link" href="/preview">Xem test preview</a>
+        </div>
+        <div class="hero-note"><span class="mono">LOCAL-FIRST</span> · Không gọi proxy bên ngoài khi tạo preview</div>
+      </section>
 
-    <p class="desc" style="color:var(--muted); margin-top:-8px;">
-      18 engine thật (20 ô test, luaegis có thêm chế độ VM riêng), mỗi engine 1 endpoint riêng (không gộp chung). Nhập code mẫu, chọn preset, bấm Obfuscate để test ngay trong trình duyệt — hoặc gọi thẳng qua API cho bot Discord (xem <a href="/docs" style="color:var(--accent)">API Docs</a>).
-    </p>
+      <section class="stat-grid" aria-label="Tình trạng hệ thống">
+        <article class="stat-card"><span class="stat-value">15</span><span class="stat-label">engine local có smoke test</span></article>
+        <article class="stat-card"><span class="stat-value">01</span><span class="stat-label">mẫu Lua vô hại dùng chung</span></article>
+        <article class="stat-card"><span class="stat-value">03</span><span class="stat-label">Vercel functions hiện tại</span></article>
+      </section>
 
-    <div id="engines"></div>
+      <section class="section-block">
+        <div class="section-heading">
+          <div><p class="eyebrow">BẮT ĐẦU</p><h2>Mỗi việc, một trang riêng.</h2></div>
+        </div>
+        <div class="feature-grid">
+          <a class="feature-card" href="/engines">
+            <span class="feature-index">01</span>
+            <h3>Engine directory</h3>
+            <p>Tìm hiểu engine, preset, trạng thái và mở tester riêng cho từng engine.</p>
+            <span class="feature-link">Mở danh mục <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="feature-card" href="/preview">
+            <span class="feature-index">02</span>
+            <h3>Test preview</h3>
+            <p>Xem input mẫu và một đoạn output đã lưu từ thư mục <code>test/</code>.</p>
+            <span class="feature-link">Xem kết quả <span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="feature-card" href="/docs">
+            <span class="feature-index">03</span>
+            <h3>API reference</h3>
+            <p>Đọc xác thực, giới hạn và thông tin endpoint trong tài liệu API.</p>
+            <span class="feature-link">Đọc tài liệu <span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </section>
+    </main>
 
-    <footer>t0api · tự host trên Vercel của bạn · không có dữ liệu nào rời khỏi server của bạn ngoài engine WeAreDevs (proxy)</footer>
+    <footer class="site-footer"><span>t0api</span><span>Lua / Luau · Self-hosted gateway</span><span><a href="/docs">Documentation</a></span></footer>
   </div>
-  <script src="/app.js"></script>
 </body>
 </html>

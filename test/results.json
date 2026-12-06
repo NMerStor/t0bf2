@@ -1,0 +1,181 @@
+[
+  {
+    "engine": "luaegis",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 648,
+    "details": {
+      "success": true,
+      "mode": "ast",
+      "localsRenamed": 4,
+      "stringsEncrypted": 1,
+      "seed": 12648430,
+      "originalBytes": 106,
+      "outputBytes": 648
+    }
+  },
+  {
+    "engine": "clyde",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 381,
+    "details": {
+      "success": true
+    }
+  },
+  {
+    "engine": "veil",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 645,
+    "details": {
+      "success": true,
+      "mode": "ast",
+      "localsRenamed": 4,
+      "stringsEncrypted": 1,
+      "seed": 12648430,
+      "originalBytes": 106,
+      "outputBytes": 645
+    }
+  },
+  {
+    "engine": "lumora",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 877375,
+    "details": {
+      "success": true,
+      "outputBytes": 877375,
+      "originalBytes": 106,
+      "seed": {
+        "k1": 86,
+        "k2": 160,
+        "k3": 149
+      }
+    }
+  },
+  {
+    "engine": "25ms-obf",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 79,
+    "details": {
+      "success": true,
+      "engine": "25ms-obf [old]",
+      "note": "Fork of Prometheus, not the original project.",
+      "preset": "Minify"
+    }
+  },
+  {
+    "engine": "hercules",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 254,
+    "details": {
+      "success": true,
+      "preset": "light"
+    }
+  },
+  {
+    "engine": "moonsecv2",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 26464,
+    "details": {
+      "success": true,
+      "experimental": true
+    }
+  },
+  {
+    "engine": "oxyfuscator",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 556,
+    "details": {
+      "success": true,
+      "engine": "oxyfuscator",
+      "preset": "balanced"
+    }
+  },
+  {
+    "engine": "moonsecv3",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 7006,
+    "details": {
+      "success": true,
+      "engine": "moonsecv3 (reconstruction, not original)",
+      "meta": {
+        "seed": 12648430,
+        "profile": "moonsec-v3/plain",
+        "bytecodeBytes": 283
+      }
+    }
+  },
+  {
+    "engine": "eatfuscator",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 522821,
+    "details": {
+      "success": true,
+      "engine": "eatfuscator",
+      "license": "AGPL-3.0 -- see docs/upstream/eatfuscator-LICENSE for the full text and lib/engines/eatfuscator/ for the unmodified source (network-use source-availability notice)."
+    }
+  },
+  {
+    "engine": "nova",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 58179,
+    "details": {
+      "success": true,
+      "engine": "nova",
+      "level": "medium"
+    }
+  },
+  {
+    "engine": "exfuscator",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 140757,
+    "details": {
+      "success": true,
+      "engine": "exfuscator",
+      "preset": "medium",
+      "seed": 12648430
+    }
+  },
+  {
+    "engine": "catph",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 86632,
+    "details": {
+      "success": true,
+      "engine": "catph",
+      "preset": "customvm"
+    }
+  },
+  {
+    "engine": "claudium",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 81,
+    "details": {
+      "success": true,
+      "engine": "claudium",
+      "preset": "lua51"
+    }
+  },
+  {
+    "engine": "ig67",
+    "success": true,
+    "statusCode": 200,
+    "outputBytes": 36748,
+    "details": {
+      "success": true,
+      "engine": "ig67"
+    }
+  }
+]

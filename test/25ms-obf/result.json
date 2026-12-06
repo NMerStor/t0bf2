@@ -1,0 +1,12 @@
+{
+  "engine": "25ms-obf",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 79,
+  "details": {
+    "success": true,
+    "engine": "25ms-obf [old]",
+    "note": "Fork of Prometheus, not the original project.",
+    "preset": "Minify"
+  }
+}

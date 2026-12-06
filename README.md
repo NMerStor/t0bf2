@@ -2,8 +2,9 @@
 
 Một site Vercel duy nhất, **18 engine** obfuscate Lua/Luau khác nhau (Lua/wasmoon, JS/TS thuần,
 1 binary C++ thật, 1 Python riêng), mỗi engine 1 (hoặc vài) route riêng dưới
-`/api/<engine>/<action>` — không gộp logic các engine vào nhau — kèm web tester (`/`) và trang
-docs (`/docs`). Toàn bộ API cũng được gộp vào 1 file `API_REFERENCE.md` để đưa thẳng cho bot/AI
+`/api/<engine>/<action>` — không gộp logic các engine vào nhau — kèm trang chủ (`/`), danh mục
+engine (`/engines`), tester riêng cho từng engine (`/tester?engine=<id>`), test preview (`/preview`)
+và docs (`/docs`). Toàn bộ API cũng được gộp vào 1 file `API_REFERENCE.md` để đưa thẳng cho bot/AI
 đọc, không cần crawl web.
 
 ## Cài đặt & deploy
@@ -22,6 +23,17 @@ cp .env.example .env.local   # chỉ để tham khảo, KHÔNG commit key thật
 5. Deploy. Vercel tự chạy `npm run build` (compile `lib/engines/**/*.ts` → `lib-dist/`) trước khi
    build function.
 6. Test local trước khi deploy thật: `vercel dev` (cần Vercel CLI + đã `vercel link`).
+
+### Smoke test các engine local
+
+Chạy `npm run test:engines` để tạo `test/<engine>/input.lua`,
+`test/<engine>/output.lua` và `result.json` cho từng engine local hiện có.
+Mẫu dùng chung chỉ cộng hai số rồi in kết quả; các route API/proxy hoặc cần
+service bên ngoài không được gọi. Kết quả lỗi được lưu trong `result.json` và
+lệnh kết thúc với mã khác 0 nếu có engine thất bại. Runner không tạo thêm
+Vercel function. Trạng thái pass chỉ xác nhận engine trả output không rỗng,
+không thực thi hay xác minh ngữ nghĩa của output. Lệnh cũng tạo
+`public/preview-data.json` để trang `/preview` hiển thị đoạn output mẫu.
 
 Bot/web gọi API bằng header `X-API-Key: <key>` hoặc `Authorization: Bearer <key>`. Chi tiết từng
 route: `API_REFERENCE.md` hoặc `/docs` sau khi deploy.
@@ -203,13 +215,15 @@ lib/
   lua-bundle.js                  # bundler chung: .lua -> package.preload cho wasmoon
 docs/upstream/                   # docs/license gốc của các dịch vụ bên thứ 3
 public/
-  index.html  docs.html  style.css  app.js   # web tester + docs
+  index.html  engines.html  engine.html  tester.html
+  preview.html  docs.html  style.css  site.css  app.js  site.js
+                                             # multi-page frontend + static smoke-test previews
 API_REFERENCE.md                 # toàn bộ API trong 1 file, cho bot/AI đọc trực tiếp
 ```
 
 ## Việc nên làm tiếp theo
 
-1. Sau deploy: test từng route ở `/` (web tester) với 1 đoạn code ngắn — ưu tiên
+1. Sau deploy: mở `/engines`, chọn từng engine để vào tester riêng — ưu tiên
    `azurevm`/`catph`/`claudium` (wasmoon, chưa test thật) và `exfuscator` (binary, verify đúng
    kiến trúc Vercel chạy là x86_64 Linux, cùng kiến trúc lúc compile).
 2. Bật Fluid Compute nếu muốn `maxDuration: 300` có tác dụng thật.

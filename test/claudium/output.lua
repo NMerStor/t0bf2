@@ -1,0 +1,1 @@
+local function a(c,d)return c+d end; local b=a(19,23) print("local smoke test",b)

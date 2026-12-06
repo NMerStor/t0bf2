@@ -1,0 +1,15 @@
+{
+  "engine": "moonsecv3",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 7006,
+  "details": {
+    "success": true,
+    "engine": "moonsecv3 (reconstruction, not original)",
+    "meta": {
+      "seed": 12648430,
+      "profile": "moonsec-v3/plain",
+      "bytecodeBytes": 283
+    }
+  }
+}

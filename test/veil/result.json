@@ -1,0 +1,15 @@
+{
+  "engine": "veil",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 645,
+  "details": {
+    "success": true,
+    "mode": "ast",
+    "localsRenamed": 4,
+    "stringsEncrypted": 1,
+    "seed": 12648430,
+    "originalBytes": 106,
+    "outputBytes": 645
+  }
+}

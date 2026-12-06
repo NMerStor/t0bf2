@@ -1,0 +1,10 @@
+{
+  "engine": "hercules",
+  "success": true,
+  "statusCode": 200,
+  "outputBytes": 254,
+  "details": {
+    "success": true,
+    "preset": "light"
+  }
+}

@@ -1,0 +1,1 @@
+local function L(L,l)return L+l end local l=L(19,23)print("local smoke test",l)
